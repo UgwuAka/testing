@@ -3,18 +3,268 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#10130f">
+    <meta name="description" content="Big-hearted contests. Life-changing prizes. Meet your next big possibility at Millionaire Club.">
+    <title>Millionaire Club — Make room for a big win</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="heading">
-    <div class="hero">Hello World, This is Emma Tech</div>
+    <div class="announcement">
+        <span class="announcement-dot"></span>
+        <span>CONTEST PLATFORM CONCEPT · ENTRIES AREN'T LIVE</span>
+        <a href="#contests">See what's live <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Millionaire Club home">
+            <span class="brand-mark" aria-hidden="true">M<span>.</span></span>
+            <span class="brand-name">millionaire<span>club</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#contests">Contests</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#winners">Our winners</a>
+        </nav>
+        <button class="button button-dark header-button" type="button" data-demo-entry>Join the club <span aria-hidden="true">↗</span></button>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span>
+        </button>
     </header>
 
-    <section class="hero-section">
-        <div class="welcome">
-            <h2>WELCOME <br> TO <br>EMMA TECH HUB</h2>
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <div class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> GOOD THINGS HAPPEN HERE</div>
+                <h1 id="hero-title">A little luck.<br>A <span class="highlight">lot of life.</span></h1>
+                <p class="hero-description">Big-hearted contests. Life-changing prizes. Your next chapter could start with one small entry.</p>
+                <div class="hero-actions">
+                    <a class="button button-lime" href="#contests">Explore live contests <span aria-hidden="true">↘</span></a>
+                    <a class="text-link" href="#how-it-works"><span class="play-icon" aria-hidden="true">▶</span> How it works</a>
+                </div>
+                <div class="social-proof">
+                    <div class="avatar-stack" aria-hidden="true">
+                        <span class="avatar avatar-one">J</span>
+                        <span class="avatar avatar-two">M</span>
+                        <span class="avatar avatar-three">A</span>
+                        <span class="avatar avatar-four">+</span>
+                    </div>
+                    <p><strong>Good company, great possibilities.</strong><br><span>Join 28,400+ hopefuls</span></p>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="art-orbit orbit-one"></div>
+                <div class="art-orbit orbit-two"></div>
+                <div class="art-sun"></div>
+                <div class="ticket ticket-back" aria-hidden="true">
+                    <span class="ticket-label">A FRESH START</span>
+                    <span class="ticket-star">✳</span>
+                </div>
+                <div class="ticket ticket-front">
+                    <div class="ticket-top"><span>THE BIG ONE</span>                    <span class="ticket-live"><i></i> FEATURED</span></div>
+                    <div class="ticket-prize">$1<span>M</span></div>
+                    <div class="ticket-rule"></div>
+                    <div class="ticket-bottom"><span>ONE WINNER. A MILLION POSSIBILITIES.</span><span>№ 001</span></div>
+                </div>
+                <div class="floating-note note-top"><span class="note-icon">↗</span><span>Dream a little<br><strong>bigger.</strong></span></div>
+                <div class="floating-note note-bottom"><span class="mini-star">✳</span><span>Good luck<br>looks good on you.</span></div>
+                <span class="art-caption">YOUR NEXT CHAPTER<br>IS CALLING.</span>
+            </div>
+            <a class="scroll-cue" href="#contests"><span></span> SCROLL TO EXPLORE</a>
+        </section>
+
+        <section class="ticker" aria-label="Our mission">
+            <div class="ticker-track" aria-hidden="true">
+                <span>BIG DREAM ENERGY</span><b>✳</b><span>REAL PEOPLE, REAL POSSIBILITY</span><b>✳</b><span>GOOD LUCK, GOOD PEOPLE</span><b>✳</b><span>BIG DREAM ENERGY</span><b>✳</b><span>REAL PEOPLE, REAL POSSIBILITY</span><b>✳</b>
+            </div>
+        </section>
+
+        <section class="contests section-wrap" id="contests" aria-labelledby="contests-title">
+            <div class="section-heading">
+                <div>
+                    <div class="eyebrow"><span class="section-number">01 /</span> THE GOOD STUFF</div>
+                    <h2 id="contests-title">Your next <span>what if?</span></h2>
+                </div>
+                <a class="text-link all-contests" href="#how-it-works">View all contests <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <div class="contest-grid">
+                <article class="contest-card contest-featured">
+                    <div class="card-art card-art-cash">
+                        <span class="card-tag"><i></i> FEATURED PRIZE</span>
+                        <span class="card-index">01</span>
+                        <div class="cash-shape" aria-hidden="true"><span>$</span></div>
+                        <span class="art-word">GO<br>BIG.</span>
+                        <div class="card-art-foot"><span>THE BIG ONE</span><span>✳</span></div>
+                    </div>
+                    <div class="contest-info">
+                        <div><p class="contest-type">LIFE-CHANGING CASH</p><h3>The Million-Dollar Moment</h3></div>
+                        <div class="contest-bottom"><p><strong>$1,000,000</strong><span>Grand prize</span></p><button class="round-arrow" type="button" aria-label="Learn about The Million-Dollar Moment" data-demo-entry>↗</button></div>
+                    </div>
+                </article>
+                <article class="contest-card">
+                    <div class="card-art card-art-home">
+                        <span class="card-tag card-tag-light"><i></i> SAMPLE CONTEST</span>
+                        <span class="card-index">02</span>
+                        <div class="home-sun" aria-hidden="true">✳</div>
+                        <span class="art-word home-word">HOME<br>HAPPY.</span>
+                        <div class="card-art-foot"><span>THE KEYS TO YOUR NEXT CHAPTER</span><span>✳</span></div>
+                    </div>
+                    <div class="contest-info">
+                        <div><p class="contest-type">A PLACE TO CALL YOURS</p><h3>Home Sweet Home</h3></div>
+                        <div class="contest-bottom"><p><strong>$500,000</strong><span>Home fund</span></p><button class="round-arrow" type="button" aria-label="Learn about Home Sweet Home" data-demo-entry>↗</button></div>
+                    </div>
+                </article>
+                <article class="contest-card">
+                    <div class="card-art card-art-travel">
+                        <span class="card-tag"><i></i> SAMPLE CONTEST</span>
+                        <span class="card-index">03</span>
+                        <div class="travel-sun" aria-hidden="true"></div>
+                        <span class="art-word travel-word">OUT<br>THERE.</span>
+                        <span class="travel-plane" aria-hidden="true">✈</span>
+                        <div class="card-art-foot"><span>THE WORLD, ON YOUR TERMS</span><span>✳</span></div>
+                    </div>
+                    <div class="contest-info">
+                        <div><p class="contest-type">GO WHERE YOU DREAM</p><h3>Somewhere Wonderful</h3></div>
+                        <div class="contest-bottom"><p><strong>$100,000</strong><span>Travel fund</span></p><button class="round-arrow" type="button" aria-label="Learn about Somewhere Wonderful" data-demo-entry>↗</button></div>
+                    </div>
+                </article>
+            </div>
+            <p class="fine-print">Contest details, eligibility and entry limits vary. See official rules before entering. No purchase necessary where applicable.</p>
+        </section>
+
+        <section class="how-section" id="how-it-works" aria-labelledby="how-title">
+            <div class="how-inner">
+                <div class="how-intro">
+                    <div class="eyebrow"><span class="section-number">02 /</span> SIMPLE AS THAT</div>
+                    <h2 id="how-title">Big dreams.<br><span>Small steps.</span></h2>
+                    <p>We keep the process refreshingly simple. No secret handshakes, just a fair shot at something wonderful.</p>
+                    <a class="button button-lime" href="#contests">Find your contest <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="steps">
+                    <article class="step">
+                        <span class="step-number">01</span>
+                        <div class="step-icon" aria-hidden="true">✳</div>
+                        <div><h3>Find your what-if</h3><p>Explore the prize that makes you stop scrolling and start dreaming.</p></div>
+                        <span class="step-arrow" aria-hidden="true">↗</span>
+                    </article>
+                    <article class="step">
+                        <span class="step-number">02</span>
+                        <div class="step-icon step-icon-outline" aria-hidden="true">↗</div>
+                        <div><h3>Enter your way</h3><p>Check the official rules for entry options, eligibility and deadlines.</p></div>
+                        <span class="step-arrow" aria-hidden="true">↗</span>
+                    </article>
+                    <article class="step">
+                        <span class="step-number">03</span>
+                        <div class="step-icon" aria-hidden="true">☼</div>
+                        <div><h3>Let possibility in</h3><p>We’ll announce winners openly. Maybe the next good-news story is yours.</p></div>
+                        <span class="step-arrow" aria-hidden="true">↗</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="winners section-wrap" id="winners" aria-labelledby="winners-title">
+            <div class="winner-mark" aria-hidden="true">✳</div>
+            <div class="eyebrow"><span class="section-number">03 /</span> GOOD NEWS CLUB</div>
+            <h2 id="winners-title">Real people.<br><span>Whole new worlds.</span></h2>
+            <div class="winner-story">
+                <div class="winner-photo" role="img" aria-label="Illustrated portrait of a smiling contest winner">
+                    <div class="portrait-sun"></div><div class="portrait-person"><span></span></div>
+                    <span class="winner-photo-label">SAMPLE WINNER STORY</span>
+                </div>
+                <blockquote>
+                    <span class="quote-mark">“</span>
+                    <p>We paid off the little things, took the trip we kept putting off, and finally got to breathe. It changed more than our bank account.</p>
+                    <footer><strong>SAMPLE TESTIMONIAL</strong><span>ILLUSTRATIVE CONCEPT COPY</span></footer>
+                </blockquote>
+                <div class="winner-stamp"><span>GOOD<br>THINGS<br>HAPPEN</span><b>✳</b></div>
+            </div>
+            <a class="text-link winner-link" href="#contests">There could be a story like yours <span aria-hidden="true">↗</span></a>
+        </section>
+
+        <section class="closing">
+            <span class="closing-spark" aria-hidden="true">✳</span>
+            <div class="eyebrow">IT COULD BE YOUR TURN</div>
+            <h2>Make room<br>for <span>a big win.</span></h2>
+            <a class="button button-dark" href="#contests">See what's possible <span aria-hidden="true">↗</span></a>
+            <span class="closing-note">YOUR NEXT CHAPTER LOOKS GOOD ON YOU.</span>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#" aria-label="Millionaire Club home">
+            <span class="brand-mark" aria-hidden="true">M<span>.</span></span>
+            <span class="brand-name">millionaire<span>club</span></span>
+        </a>
+        <p>Big-hearted contests. Good people. Great possibilities.</p>
+        <div class="footer-links"><a href="#how-it-works">Official rules</a><a href="#how-it-works">FAQ</a><a href="#how-it-works">Contact</a></div>
+        <small>© 2026 MILLIONAIRE CLUB. CONCEPT DEMO. 18+ WHERE REQUIRED. PLAY RESPONSIBLY.</small>
+    </footer>
+
+    <div class="demo-dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title" hidden>
+        <div class="dialog-backdrop" data-close-dialog></div>
+        <div class="dialog-card">
+            <button class="dialog-close" type="button" aria-label="Close dialog" data-close-dialog>×</button>
+            <span class="dialog-spark" aria-hidden="true">✳</span>
+            <p class="eyebrow">A LITTLE HEADS-UP</p>
+            <h2 id="dialog-title">This is a design preview.</h2>
+            <p>Contest entries aren't live on this demo page. No entry has been made, and no purchase is needed to explore the concept.</p>
+            <button class="button button-lime dialog-ok" type="button" data-close-dialog>Got it <span aria-hidden="true">↗</span></button>
         </div>
-    </section>
+    </div>
+    <script>
+        (function () {
+            var dialog = document.querySelector(".demo-dialog");
+            var menuToggle = document.querySelector(".menu-toggle");
+            var navigation = document.querySelector(".main-nav");
+            var dialogOpener;
+
+            function closeDialog() {
+                dialog.hidden = true;
+                if (dialogOpener) {
+                    dialogOpener.focus();
+                }
+            }
+
+            document.querySelectorAll("[data-demo-entry]").forEach(function (button) {
+                button.addEventListener("click", function () {
+                    dialogOpener = button;
+                    dialog.hidden = false;
+                    document.querySelector(".dialog-ok").focus();
+                });
+            });
+
+            document.querySelectorAll("[data-close-dialog]").forEach(function (button) {
+                button.addEventListener("click", function () {
+                    closeDialog();
+                });
+            });
+
+            document.addEventListener("keydown", function (event) {
+                if (event.key === "Escape" && !dialog.hidden) {
+                    closeDialog();
+                }
+            });
+
+            menuToggle.addEventListener("click", function () {
+                var isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+                menuToggle.setAttribute("aria-expanded", String(!isOpen));
+                menuToggle.setAttribute("aria-label", isOpen ? "Open menu" : "Close menu");
+                navigation.classList.toggle("nav-open", !isOpen);
+            });
+
+            navigation.querySelectorAll("a").forEach(function (link) {
+                link.addEventListener("click", function () {
+                    menuToggle.setAttribute("aria-expanded", "false");
+                    menuToggle.setAttribute("aria-label", "Open menu");
+                    navigation.classList.remove("nav-open");
+                });
+            });
+        }());
+    </script>
 </body>
 </html>
