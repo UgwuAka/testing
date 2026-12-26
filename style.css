@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.heading {
+    background-color: green;
+    text-align: center;
+    color: yellow;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.welcome{
+    display: flex;
+    justify-content: center;
+    border: 3px solid slateblue;
+    margin: 25px;
+    padding: 15px;
+}
+
+h2{
+    text-align: center;
+}
